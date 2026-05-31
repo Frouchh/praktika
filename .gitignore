@@ -1,0 +1,26 @@
+/node_modules
+/public/hot
+/public/storage
+/storage/*.key
+/vendor
+.env
+.env.backup
+.env.production
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+auth.json
+npm-debug.log
+yarn-error.log
+/.fleet
+/.idea
+/.vscode
+
+# Локальные логи и временные файлы
+/storage/logs/*.log
+download_log.txt
+download-result.txt
+*.tmp
+
+# Python-скрипты (проект на PHP; не обязательны)
+/scripts/*.py
