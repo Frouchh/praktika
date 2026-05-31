@@ -24,3 +24,7 @@ download-result.txt
 
 # Python-скрипты (проект на PHP; не обязательны)
 /scripts/*.py
+/scripts/__pycache__/
+
+# Composer phar (скачивается setup-скриптом)
+/composer.phar
